@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window name="Popwnd" size="360,40" sizebox="4,4,4,4" caption="0,0,0,0" mininfo="360,40" maxinfo="360,40" roundcorner="2,2" showshadow="true" shadowcorner="8,8,8,8" >
+    <Font id="0" name="微软雅黑" size="12" bold="false" italic="false" default="true" />
+    <Font id="1" name="微软雅黑" size="14" bold="true" italic="false" />
+    <VerticalLayout  width="360" height="40" >
+        <HorizontalLayout width="360" height="40" bkcolor="#FF212735">
+            <Label name="acc_msg_show" float="true" font="2" pos="0,-6,0,0" width="360" height="40" textcolor="#FFFFFFFF" disabledtextcolor="#FFA7A6AA" align="center"/>		 
+        </HorizontalLayout>
+    </VerticalLayout>
+</Window>

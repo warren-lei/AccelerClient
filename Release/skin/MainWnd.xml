@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="360,560" sizebox="4,4,4,4"  caption="0,0,0,40" mininfo="360,560" maxinfo="360,560" roundcorner="2,2" showshadow="true" shadowcolor="#FF000000" shadowsize="2" shadowdarkness="130" shadowcorner="23,15,23,33" >
+    <Font id="0" name="微软雅黑" size="12" bold="false" italic="false" default="true" />
+    <Font id="1" name="微软雅黑" size="11" bold="false" italic="false" />
+	<Font id="2" name="微软雅黑" size="14" bold="false" italic="false" />
+	<Font id="3" name="微软雅黑" size="16" bold="false" italic="false" />
+	<Font id="4" name="微软雅黑" size="9" bold="false" italic="false" />
+	<Font id="5" name="微软雅黑" size="18" bold="false" italic="false" />
+	<Font id="6" name="微软雅黑" size="10" bold="false" italic="false" />
+	<Font id="7" name="微软雅黑" size="34" bold="false" italic="false" />
+	
+	<Default name="Option" value="textcolor=&quot;#FF386382&quot; hottextcolor=&quot;#FF386382&quot; selectedtextcolor=&quot;#FF386382&quot; disabledtextcolor=&quot;#FF386382&quot; textpadding=&quot;18,2,0,0&quot; align=&quot;left&quot; selectedimage=&quot;file='checked.png' source='0,0,20,20' dest='0,0,20,20'&quot; normalimage=&quot;file='unchecked.png' source='0,0,20,20' dest='0,0,20,20'&quot;" />
+	<Default name="Button" value="disabledtextcolor=&quot;#FFB8E4CF&quot;" />
+    <VerticalLayout name="main_wnd" width="360" height="560" bkcolor1="#FF007BFF" bkcolor="#FF01ABFF" gradient="hor">
+         <HorizontalLayout width="360" height="41" childvalign="vcenter">
+            <Label name="version_label" width="120" height="17" textcolor="#FFFFFFFF" text="V速网游加速器1.0.0" font="0" textpadding="10,0,0,0"/>
+			<Button name="recharge_btn" width="60" height="20" text="充值" textcolor="#FFFFFFFF" textpadding="15,0,0,0" font="0" bkimage="file='TaskSkin\icon_recharge.png' source='0,0,12,12' dest='10,4,22,16'" padding="90,0,0,0" cursor="hand" bordercolor="#FFFFFFFF" bordersize="1" borderround="18,18"/>
+            <VerticalLayout width="80" height="40" padding="10,0,0,0">
+				<Button name="account_operater_btn" tooltip="菜单栏" float="true" pos="0,10,0,0" width="18" height="18" bkimage="file='TaskSkin\menu_bar_normal.png'" hotimage="file='TaskSkin\menu_bar_hover.png'" textcolor="#FF000000" align="center" cursor="hand"/>
+                <Button name="main_wnd_min" tooltip="最小化" float="true" pos="26,10,0,0" width="18" height="18" bkimage="file='TaskSkin\minimize_btnnormal.png'" hotimage="file='TaskSkin\minimize_btn_hover.png'" textcolor="#FF000000" align="center" cursor="hand"/>
+                <Button name="main_wnd_close" tooltip="关闭" float="true" pos="52,10,0,0" width="18" height="18" bkimage="file='TaskSkin\close_btnnormal.png'" hotimage="file='TaskSkin\close_btnhot.png'" textcolor="#FF000000" align="center" cursor="hand"/>
+            </VerticalLayout>
+        </HorizontalLayout>
+        
+        <TabLayout name="main_wnd_switch">
+            <HorizontalLayout name="acc_normal">	
+				<Label name="speed_game" text="" font="2" float="true" pos="0,19,0,0" width="360" height="20" textcolor="#FFFFFFFF" disabledtextcolor="#FFA7A6AA" align="center"/>
+                <Button name="set_gamebk_1" enabled="false" float="true" pos="80,75,0,0" width="200" height="200" normalimage="file='TaskSkin\gameIcon_1.png'" textcolor="#FFFFFFFF" align="center" />
+				<Button name="speed_logo"  enabled="false" float="true" pos="118,116,0,0" width="124" height="124" normalimage="file='TaskSkin\speed_logo.png'" textcolor="#FFFFFFFF" align="center" />
+				<Button name="game_icon_btn" enabled="false" float="true" pos="156,151,0,0" width="48" height="48" bkimage="" textcolor="#FFFFFFFF"  align="center" />               
+				<Button name="begin_speed_btn" text="立即加速" textcolor="#FF0198F9" disabledtextcolor="#FF0198F9" align="center" font="3" float="true" pos="65,352,0,0" width="230" height="54" hotimage="file='TaskSkin\accbtn_hot.png'" pushedimage="file='TaskSkin\accbtn_press.png'" normalimage="file='TaskSkin\accbtn_normal.png'" disabledimage="file='TaskSkin\accing_btn_normal.png'" cursor="hand"/>				
+
+			</HorizontalLayout>
+         
+		   <HorizontalLayout name="acc_ing">
+				<Label name="speeding_game_name" text="" font="2" float="true" pos="0,19,0,0" width="360" height="20" textcolor="#FFFFFFFF" disabledtextcolor="#FFA7A6AA" align="center"/>		
+				<Button name="back_btning" visible="false" text="" float="true" pos="20,20,0,0" width="30" height="40" normalimage="file='TaskSkin\icon_back_normal.png'" hotimage="file='TaskSkin\icon_back_hover.png'" align="center" />
+                <Ring name="setgame_ing_1" float="true" pos="118,113,0,0" width="124" height="124" bkimage="TaskSkin/gameIcon_2.png" textcolor="#FFFFFFFF"  align="center"/>
+				<Ring name="setgame_ing_2" float="true" pos="80,75,0,0" width="200" height="200" bkimage="TaskSkin/gameIcon_1.png" textcolor="#FFFFFFFF"  valign="vcenter"/>
+				<Button name="game_icon_ing" enabled="false" visible="true" float="true" pos="156,151,0,0" width="48" height="48" bkimage="" textcolor="#FFFFFFFF"  align="center" />				
+				<!--Label name="speeding_btn_status" text="" font="3" textcolor="#FFE8E8E8" disabledtextcolor="#FFA7A6AA"  align="center" float="true" textpadding="10,10,10,30" font="3" pos="49,381,0,0" width="258" height="90" bkimage="file='TaskSkin\accing_btn_normal.png'"/-->
+				<Button name="begin_speeding_btn" text="正在努力加速中..." textcolor="#FF0198F9" enabled="false" disabledtextcolor="#FF0198F9" align="center" float="true" font="3" pos="65,352,0,0" width="230" height="54" hotimage="file='TaskSkin\accbtn_hot.png'" pushedimage="file='TaskSkin\accbtn_press.png'" normalimage="file='TaskSkin\accbtn_normal.png'" disabledimage="file='TaskSkin\accing_btn_normal.png'" cursor="hand"/>	
+                <HorizontalLayout name="virtual_tap_wnd" visible="false" pos="0,100,0,0" float="true" width="360" height="200" bkcolor="#FFFFFFFF">
+					<Button visible="true" name="netclose" float="true" pos="328,10,0,0" width="22" height="22" bkimage="TaskSkin\close2_btn.png"/>
+					<Text text="正在使用模式四加速，该模式需要安装虚拟网卡" textcolor="#FF666666"  font="2" float="true" pos="55,65,0,0" width="275" height="110" showhtml="false" />
+					<Text  text="" float="true" pos="55,92,0,0" width="275" height="110" textcolor="#FF666666" showhtml="false" />
+					<Button name="install_tap_btn" text="立即安装" textcolor="#FF666666" float="true" pos="130,130,0,0" textpadding="10,10,10,16" width="110" height="46" hotimage="file='TaskSkin\submit_game_hot.png'" normalimage="file='TaskSkin\submit_game_normal.png'" />
+				</HorizontalLayout>
+				
+			</HorizontalLayout>
+			<HorizontalLayout name="acc_success">				
+				<Label name="speedgame_suc" text="" font="2" float="true" pos="0,19,0,0" width="360" height="20" textcolor="#FFFFFFFF" disabledtextcolor="#FFA7A6AA" align="center" />
+				<Ring name="setgame_ing_1" float="true" pos="118,113,0,0" width="124" height="124" bkimage="TaskSkin/gameIcon_2.png" textcolor="#FFFFFFFF"  align="center"/>
+				<Ring name="setgame_ingok_2" float="true" pos="80,75,0,0" width="200" height="200" bkimage="TaskSkin/gameIcon_1.png" textcolor="#FFFFFFFF" valign="vcenter"/>
+				<Label name="game_time_proval" text="10" font="7" float="true" pos="120,144,0,0"  width="110" height="60" bkimage="" textcolor="#FFFFFFFF" align="center"/>
+				<Label name="game_time_unit" text="ms" float="true" font="3" pos="200,144,0,0" width="48" height="48" textcolor="#FFFFFFFF"  align="left" valign="bottom"/>				
+				<Button font="0" text="加速成功" enabled="false" float="true" pos="152,199,0,0" width="62" height="22" bkimage="file='TaskSkin\acc_status_ico.png'" disabledtextcolor="#FFFFFFFF" textcolor="#FFFFFFFF"  align="center" />								
+				<Label name="acc_time_label" width="98" height="17" float="true" pos="131,305,0,0" text="已加速：00:00:00" font="0" textcolor="#FFFFFFFF"/>                
+                <Button name="stop_speed_btn" text="停止加速" font="3" textcolor="#FFFFFFFF" align="center" float="true" pos="65,352,0,0" width="230" height="54" normalimage="file='TaskSkin\stop_acc_normal.png'" hotimage="file='TaskSkin\stop_acc_hover.png'" pushedimage="file='TaskSkin\stop_acc_pressed.png'" align="center" cursor="hand"/>	
+			    <HorizontalLayout name="warning_wnd" visible="false" pos="51,95,0,0" float="true" width="258" height="288" bkcolor="#FFFFFFFF" roundcorner="4,4">
+					<HorizontalLayout>
+                        <Label name="pop_wnd_tile" width="93" height="20" text="V速网游加速器" font="2" textcolor="#FF101010" float="true" pos="16,16,0,0"/>
+                        <Button name="pop_wnd_close" width="18" height="18" tooltip="关闭" float="true" pos="224,18,0,0" bkimage="file='TaskSkin/icon_close_18x18.png'" cursor="hand"/>
+                    </HorizontalLayout>
+                    <Label name="warning_icon" float="true" pos="87,56,0,0" width="84" height="84" bkimage="TaskSkin\icon_warning.png" />
+					<Text name = "warning_text" Text="加速过程中切换账号将导致加速停止 您确定要切换吗？" wordbreak="true" font="2" float="true" pos="0,160,0,0" textcolor="#FF666666" width="258" height="200" align="center" showhtml="true" />
+					<Button name="warning_btn_ok" text="确定" textcolor="#FF0198F9" float="true" align="center" pos="41,230,0,0" width="78" height="28" hotimage="file='TaskSkin\cancelbtn_78x28_normal.png'" normalimage="file='TaskSkin\cancelbtn_78x28_normal.png'" cursor="hand"/>	
+                    <Button name="warning_btn_cancel" text="取消" textcolor="#FF0198F9" float="true" align="center" pos="139,230,0,0" width="78" height="28" hotimage="file='TaskSkin\cancelbtn_78x28_normal.png'" normalimage="file='TaskSkin\cancelbtn_78x28_normal.png'" cursor="hand"/>						
+				</HorizontalLayout>				
+			</HorizontalLayout>		
+		 	<HorizontalLayout name="acc_failed_wnd">		
+				<Label name="speedgame_ingerr" text="" font="2" float="true" pos="0,19,0,0" width="360" height="20" textcolor="#FFFFFFFF" disabledtextcolor="#FFA7A6AA" align="center" />
+				<Button name="back_btn_err" text="" float="true" pos="20,10,0,0" width="30" height="40" normalimage="file='TaskSkin\back_normal.png'" hotimage="file='TaskSkin\back_hover.png'" textcolor="#FF000000" align="center" cursor="hand"/>
+                <Button name="set_gameerrbk_1" enabled="false" float="true" pos="118,113,0,0" width="124" height="124" normalimage="file='TaskSkin\gameIcon_2.png'" textcolor="#FFFFFFFF" align="center" />
+				<Button name="set_gameerrbk_2" enabled="false" float="true" pos="80,75,0,0" width="200" height="200" normalimage="file='TaskSkin\gameIcon_1.png'" textcolor="#FFFFFFFF" align="center" />
+				<Button name="gameerr_icon_btn" enabled="false" float="true" pos="156,151,0,0" width="48" height="48" bkimage="" textcolor="#FFFFFFFF"  align="center" />
+                <HorizontalLayout childalign="center">
+                    <Control/>
+                    <Label name="speed_status_ingerr" text="加速失败，请重试" font="2" padding="0,325,0,0" autocalcwidth="true" height="20" textcolor="#FFFFFFFF" textpadding="10,0,10,0" bkcolor="#FFE66B88" borderround="21,21"/>
+                    <Control/>
+                </HorizontalLayout>
+                <Button name="speed_btn_new" text="重新加速" textcolor="#FF0198F9" disabledtextcolor="#FF0198F9" align="center" font="3" float="true" pos="65,352,0,0" width="230" height="54" hotimage="file='TaskSkin\accbtn_hot.png'" pushedimage="file='TaskSkin\accbtn_press.png'" normalimage="file='TaskSkin\accbtn_normal.png'" disabledimage="file='TaskSkin\accing_btn_normal.png'" cursor="hand"/>
+			</HorizontalLayout> 					
+				
+        </TabLayout>
+		<HorizontalLayout name="updating_wnd" visible="false" pos="51,95,0,0" float="true" width="258" height="288" bkcolor="#FFFFFFFF" roundcorner="4,4">
+		    <HorizontalLayout>
+                <Label width="93" height="20" text="检查更新" font="2" textcolor="#FF101010" float="true" pos="16,16,0,0"/>
+                <Button name="updating_close" width="18" height="18" tooltip="关闭" float="true" pos="224,18,0,0" bkimage="file='TaskSkin/icon_close_18x18.png'" cursor="hand"/>
+            </HorizontalLayout>
+            <Ring bkimage="TaskSkin\node_refresh_animation.png" float="true" pos="97,66,0,0" width="64" height="64"/>					
+		    <Text name = "nupdating_text" Text="正在为您检查最新版本，请稍后" wordbreak="true" font="2" float="true" pos="0,160,0,0" textcolor="#FF666666" width="258" height="200" align="center" showhtml="true" />		    
+	    </HorizontalLayout>
+		<HorizontalLayout name="no_update_wnd" visible="false" pos="51,95,0,0" float="true" width="258" height="288" bkcolor="#FFFFFFFF" roundcorner="4,4">
+		    <HorizontalLayout>
+                <Label width="93" height="20" text="检查更新" font="2" textcolor="#FF101010" float="true" pos="16,16,0,0"/>
+                <Button name="no_update_close" width="18" height="18" tooltip="关闭" float="true" pos="224,18,0,0" bkimage="file='TaskSkin/icon_close_18x18.png'" cursor="hand"/>
+            </HorizontalLayout>
+            <Label float="true" pos="87,56,0,0" width="84" height="84" bkimage="TaskSkin\icon_sucess.png" />
+		    <Text name = "no_update_text" Text="您当前使用的版本是最新版本 无需更新升级" wordbreak="true" font="2" float="true" pos="0,160,0,0" textcolor="#FF666666" width="258" height="200" align="center" showhtml="true" />
+		    <Button name="no_update_ok" text="确定" textcolor="#FF0198F9" float="true" align="center" pos="90,230,0,0" width="78" height="28" hotimage="file='TaskSkin\cancelbtn_78x28_normal.png'" normalimage="file='TaskSkin\cancelbtn_78x28_normal.png'" cursor="hand"/>						
+	    </HorizontalLayout>
+        
+		<HorizontalLayout name="need_update_wnd" visible="false" pos="51,95,0,0" float="true" width="258" height="288" bkcolor="#FFFFFFFF" roundcorner="4,4">
+		    <HorizontalLayout>
+                <Label width="93" height="20" text="检查更新" font="2" textcolor="#FF101010" float="true" pos="16,16,0,0"/>
+                <Button name="need_update_close" width="18" height="18" tooltip="关闭" float="true" pos="224,18,0,0" bkimage="file='TaskSkin/icon_close_18x18.png'" cursor="hand"/>
+            </HorizontalLayout>
+            <Label float="true" pos="87,56,0,0" width="84" height="84" bkimage="TaskSkin\icon_warning.png" />
+		    <Text name = "need_update_text" Text="检测到有版本更新 是否需要进行升级？" wordbreak="true" font="2" float="true" pos="0,160,0,0" textcolor="#FF666666" width="258" height="200" align="center" showhtml="true" />
+		    <Button name="need_update_ok" text="更新升级" textcolor="#FF0198F9" float="true" align="center" pos="41,230,0,0" width="78" height="28" hotimage="file='TaskSkin\cancelbtn_78x28_normal.png'" normalimage="file='TaskSkin\cancelbtn_78x28_normal.png'" cursor="hand"/>	
+            <Button name="cancel_update" text="取消" textcolor="#FF0198F9" float="true" align="center" pos="139,230,0,0" width="78" height="28" hotimage="file='TaskSkin\cancelbtn_78x28_normal.png'" normalimage="file='TaskSkin\cancelbtn_78x28_normal.png'" cursor="hand"/>						
+	    </HorizontalLayout>
+        <VerticalLayout name="setting_wnd" visible="true" float="true" pos="0,466,0,0" width="360" height="60">
+            <Label name="node_label" float="true" pos="120,17,0,0" width="64" height="17" text="节点获取中" align="center" textcolor="#FFFFFFFF" font="0"/>
+            <Label name="split_line" float="true" pos="194,21,0,0" width="1" height="10" bordercolor="#FFFFFFFF" bordersize="0,0,1,0" />
+            <Label name="speed_mode_label" float="true" pos="205,17,0,0" width="56" height="17" text="自动模式" textcolor="#FFFFFFFF" font="0"/>
+        </VerticalLayout>
+        <HorizontalLayout name="bottom_menu_wnd" visible="true" float="true" pos="0,516,0,0" width="360" height="46">
+		    <Button name="check_update_btn" float="true" pos="12,15,0,0" width="62" height="17" text="检查更新" textcolor="#FFFFFFFF" textpadding="14,0,0,0" normalimage="file='TaskSkin\icon_update.png' source='0,0,10,10' dest='0,3,10,13'"  cursor="hand"/>			
+			<Button name="setting_btn" float="true" pos="283,15,0,0" width="68" height="17" text="加速设置" tooltip="点击设置节点及加速模式" font="0" textcolor="#FFFFFFFF" textpadding="16,0,0,0" normalimage="file='TaskSkin\icon_setting.png' source='0,0,14,14' dest='0,2,14,16'" cursor="hand"/>
+        </HorizontalLayout>
+        <VerticalLayout name="account_operater_layout" visible="false" float="true" pos="248,38,0,0" width="80" height="120" bkcolor="#FFFFFFFF" >
+        	<Button name="vipinfo" text="会员信息"  hotbkcolor="#FFCCE5FF" textcolor="#FF666666" hottextcolor="#FF666666" align="center" float="true" font="1" pos="0,0,0,0" width="80" height="30" cursor="hand"/>
+        	<Button name="repair_tools_btn" text="修复工具" hotbkcolor="#FFCCE5FF" textcolor="#FF666666" hottextcolor="#FF666666" align="center" float="true"  font="1" pos="0,30,0,0" width="80" height="30" cursor="hand"/>
+            <Button name="switchAccount" text="切换账号" hotbkcolor="#FFCCE5FF" textcolor="#FF666666" hottextcolor="#FF666666" align="center" float="true"  font="1" pos="0,60,0,0" width="80" height="30" cursor="hand"/>
+        	<Button name="loginOut" text="退出程序" hotbkcolor="#FFCCE5FF" textcolor="#FF666666" hottextcolor="#FF666666" align="center"  float="true" font="1" pos="0,90,0,0" width="80" height="30" cursor="hand"/>
+        </VerticalLayout>
+		
+    </VerticalLayout>
+</Window>

@@ -1,0 +1,68 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.27004.2009
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "AccelerClient", "AccelerClient\AccelerClient.vcxproj", "{7D1C7692-E5F3-48DF-ADE4-C82CFA79FE96}"
+	ProjectSection(ProjectDependencies) = postProject
+		{F6ACCA50-9682-4963-B3EE-C50130FF5B97} = {F6ACCA50-9682-4963-B3EE-C50130FF5B97}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "InterfaceLogic", "InterfaceLogic\InterfaceLogic.vcxproj", "{E6689CBF-2D22-4977-8EB3-79F368047C2F}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ygchrome", "ygchrome\ygchrome.vcxproj", "{F6ACCA50-9682-4963-B3EE-C50130FF5B97}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "AutoUpgrader", "AutoUpgrader\AutoUpgrader.vcxproj", "{CFBB4142-DB5A-4895-8F04-46A40F1B453F}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Uninstall", "Uninstall\Uninstall.vcxproj", "{B3A3D6BD-16DF-4D33-A10F-4AC053B92609}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7D1C7692-E5F3-48DF-ADE4-C82CFA79FE96}.Debug|x64.ActiveCfg = Debug|x64
+		{7D1C7692-E5F3-48DF-ADE4-C82CFA79FE96}.Debug|x64.Build.0 = Debug|x64
+		{7D1C7692-E5F3-48DF-ADE4-C82CFA79FE96}.Debug|x86.ActiveCfg = Debug|Win32
+		{7D1C7692-E5F3-48DF-ADE4-C82CFA79FE96}.Debug|x86.Build.0 = Debug|Win32
+		{7D1C7692-E5F3-48DF-ADE4-C82CFA79FE96}.Release|x64.ActiveCfg = Release|x64
+		{7D1C7692-E5F3-48DF-ADE4-C82CFA79FE96}.Release|x64.Build.0 = Release|x64
+		{7D1C7692-E5F3-48DF-ADE4-C82CFA79FE96}.Release|x86.ActiveCfg = Release|Win32
+		{7D1C7692-E5F3-48DF-ADE4-C82CFA79FE96}.Release|x86.Build.0 = Release|Win32
+		{E6689CBF-2D22-4977-8EB3-79F368047C2F}.Debug|x64.ActiveCfg = Debug|x64
+		{E6689CBF-2D22-4977-8EB3-79F368047C2F}.Debug|x64.Build.0 = Debug|x64
+		{E6689CBF-2D22-4977-8EB3-79F368047C2F}.Debug|x86.ActiveCfg = Debug|Win32
+		{E6689CBF-2D22-4977-8EB3-79F368047C2F}.Debug|x86.Build.0 = Debug|Win32
+		{E6689CBF-2D22-4977-8EB3-79F368047C2F}.Release|x64.ActiveCfg = Release|x64
+		{E6689CBF-2D22-4977-8EB3-79F368047C2F}.Release|x64.Build.0 = Release|x64
+		{E6689CBF-2D22-4977-8EB3-79F368047C2F}.Release|x86.ActiveCfg = Release|Win32
+		{E6689CBF-2D22-4977-8EB3-79F368047C2F}.Release|x86.Build.0 = Release|Win32
+		{F6ACCA50-9682-4963-B3EE-C50130FF5B97}.Debug|x64.ActiveCfg = Debug|Win32
+		{F6ACCA50-9682-4963-B3EE-C50130FF5B97}.Debug|x86.ActiveCfg = Debug|Win32
+		{F6ACCA50-9682-4963-B3EE-C50130FF5B97}.Debug|x86.Build.0 = Debug|Win32
+		{F6ACCA50-9682-4963-B3EE-C50130FF5B97}.Release|x64.ActiveCfg = Release|Win32
+		{F6ACCA50-9682-4963-B3EE-C50130FF5B97}.Release|x86.ActiveCfg = Release|Win32
+		{F6ACCA50-9682-4963-B3EE-C50130FF5B97}.Release|x86.Build.0 = Release|Win32
+		{CFBB4142-DB5A-4895-8F04-46A40F1B453F}.Debug|x64.ActiveCfg = Debug|Win32
+		{CFBB4142-DB5A-4895-8F04-46A40F1B453F}.Debug|x86.ActiveCfg = Debug|Win32
+		{CFBB4142-DB5A-4895-8F04-46A40F1B453F}.Debug|x86.Build.0 = Debug|Win32
+		{CFBB4142-DB5A-4895-8F04-46A40F1B453F}.Release|x64.ActiveCfg = Release|Win32
+		{CFBB4142-DB5A-4895-8F04-46A40F1B453F}.Release|x86.ActiveCfg = Release|Win32
+		{CFBB4142-DB5A-4895-8F04-46A40F1B453F}.Release|x86.Build.0 = Release|Win32
+		{B3A3D6BD-16DF-4D33-A10F-4AC053B92609}.Debug|x64.ActiveCfg = Debug|Win32
+		{B3A3D6BD-16DF-4D33-A10F-4AC053B92609}.Debug|x86.ActiveCfg = Debug|Win32
+		{B3A3D6BD-16DF-4D33-A10F-4AC053B92609}.Debug|x86.Build.0 = Debug|Win32
+		{B3A3D6BD-16DF-4D33-A10F-4AC053B92609}.Release|x64.ActiveCfg = Release|Win32
+		{B3A3D6BD-16DF-4D33-A10F-4AC053B92609}.Release|x86.ActiveCfg = Release|Win32
+		{B3A3D6BD-16DF-4D33-A10F-4AC053B92609}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {55270AE4-B969-4D09-B5D6-300021B5C5D4}
+	EndGlobalSection
+EndGlobal

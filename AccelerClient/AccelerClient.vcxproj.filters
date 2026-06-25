@@ -1,0 +1,307 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="unzip">
+      <UniqueIdentifier>{6621bec1-f815-4ea3-90b4-8669377b6253}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="md5">
+      <UniqueIdentifier>{24003c6a-2b57-44d1-babe-ad1ff7ac2887}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TripleDes">
+      <UniqueIdentifier>{78f9a5af-c38e-4aaf-a638-d3b2b9c01142}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Threads">
+      <UniqueIdentifier>{2c6d5823-507b-4085-b96d-93554dc0a749}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="notification">
+      <UniqueIdentifier>{4af2f4d0-ae15-43fd-a806-14bdb27e7f98}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sqlite">
+      <UniqueIdentifier>{d42dcd57-f50e-4653-92f8-e687faba16d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Ping">
+      <UniqueIdentifier>{1bf9a306-0e20-48af-a7ee-0fd2fe8aaa4e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CrashReporter">
+      <UniqueIdentifier>{0b8345b0-da2b-4dbc-b0ac-03d51b35e11b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="stdafx.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SystemInfo.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="unzip.h">
+      <Filter>unzip</Filter>
+    </ClInclude>
+    <ClInclude Include="ListEx.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="md5\Md5.h">
+      <Filter>md5</Filter>
+    </ClInclude>
+    <ClInclude Include="TripleDes\TripleDes.h">
+      <Filter>TripleDes</Filter>
+    </ClInclude>
+    <ClInclude Include="CLoginWind.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CMainWnd.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CSliderWnd.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="MyMessageBox.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AbstractCommunication.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ParentHWND.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalData.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="util.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ProfileWapper.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="WindowDrawer.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="UserMsg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Threads\ThreadsImpl.h">
+      <Filter>Threads</Filter>
+    </ClInclude>
+    <ClInclude Include="Threads\ThreadsManager.h">
+      <Filter>Threads</Filter>
+    </ClInclude>
+    <ClInclude Include="CRingUI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="notification\notification_details.h">
+      <Filter>notification</Filter>
+    </ClInclude>
+    <ClInclude Include="notification\notification_observer.h">
+      <Filter>notification</Filter>
+    </ClInclude>
+    <ClInclude Include="notification\notification_registrar.h">
+      <Filter>notification</Filter>
+    </ClInclude>
+    <ClInclude Include="notification\notification_service.h">
+      <Filter>notification</Filter>
+    </ClInclude>
+    <ClInclude Include="notification\notification_service_impl.h">
+      <Filter>notification</Filter>
+    </ClInclude>
+    <ClInclude Include="notification\notification_source.h">
+      <Filter>notification</Filter>
+    </ClInclude>
+    <ClInclude Include="notification\notification_types.h">
+      <Filter>notification</Filter>
+    </ClInclude>
+    <ClInclude Include="ProcessStarter.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="StarterLoop.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CCircleProgressUI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Base64UrlSafe.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="sqlite\sqlite3.h">
+      <Filter>sqlite</Filter>
+    </ClInclude>
+    <ClInclude Include="sqlite\SqliteManager.h">
+      <Filter>sqlite</Filter>
+    </ClInclude>
+    <ClInclude Include="Encrypt.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Ping\PingIpAddress.h">
+      <Filter>Ping</Filter>
+    </ClInclude>
+    <ClInclude Include="RegisterOperation.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="VaieeNetLib.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CrashReporter\CrashRpt.h">
+      <Filter>CrashReporter</Filter>
+    </ClInclude>
+    <ClInclude Include="CrashReporter\CrashRptProbe.h">
+      <Filter>CrashReporter</Filter>
+    </ClInclude>
+    <ClInclude Include="CrashReporter\CrashHandler.h">
+      <Filter>CrashReporter</Filter>
+    </ClInclude>
+    <ClInclude Include="Ping\PingProxy.h">
+      <Filter>Ping</Filter>
+    </ClInclude>
+    <ClInclude Include="win.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CNoticeWnd.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CPayWnd.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="QRGenerator.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="QQWechatWnd.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SystemInfo.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="unzip.cpp">
+      <Filter>unzip</Filter>
+    </ClCompile>
+    <ClCompile Include="ListEx.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="md5\Md5.cpp">
+      <Filter>md5</Filter>
+    </ClCompile>
+    <ClCompile Include="TripleDes\TripleDes.cpp">
+      <Filter>TripleDes</Filter>
+    </ClCompile>
+    <ClCompile Include="Encrypt.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CLoginWind.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CMainWnd.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="MyMessageBox.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CSliderWnd.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ParentHWND.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalData.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="util.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowDrawer.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Threads\ThreadsImpl.cpp">
+      <Filter>Threads</Filter>
+    </ClCompile>
+    <ClCompile Include="CRingUI.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="notification\notification_registrar.cc">
+      <Filter>notification</Filter>
+    </ClCompile>
+    <ClCompile Include="notification\notification_service_impl.cc">
+      <Filter>notification</Filter>
+    </ClCompile>
+    <ClCompile Include="ProcessStarter.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="StarterLoop.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CCircleProgressUI.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Base64UrlSafe.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="sqlite\SqliteManager.cpp">
+      <Filter>sqlite</Filter>
+    </ClCompile>
+    <ClCompile Include="Ping\PingIpAddress.cpp">
+      <Filter>Ping</Filter>
+    </ClCompile>
+    <ClCompile Include="CrashReporter\CrashHandler.cpp">
+      <Filter>CrashReporter</Filter>
+    </ClCompile>
+    <ClCompile Include="Ping\PingProxy.cpp">
+      <Filter>Ping</Filter>
+    </ClCompile>
+    <ClCompile Include="CNoticeWnd.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CPayWnd.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="QQWechatWnd.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="AccelerClient.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="small.ico">
+      <Filter>资源文件</Filter>
+    </Image>
+    <Image Include="res\logo.ico">
+      <Filter>资源文件</Filter>
+    </Image>
+    <Image Include="res\traylogo.ico">
+      <Filter>资源文件</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="DuiLib.lib" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="PropertySheet.props" />
+    <None Include="res\skin.zip">
+      <Filter>资源文件</Filter>
+    </None>
+  </ItemGroup>
+</Project>

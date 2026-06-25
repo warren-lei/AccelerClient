@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window name="Recommendwnd" size="450,366" sizebox="4,4,4,4" caption="0,0,0,40" mininfo="442,326" maxinfo="442,326" roundcorner="1,1" showshadow="true" shadowcolor="#FF000000" shadowsize="2" shadowdarkness="130" shadowcorner="8,8,8,8">
+    
+	<Font id="0" name="微软雅黑" size="12" bold="false" italic="false" default="true" />
+    <Font id="1" name="微软雅黑" size="14" bold="true" italic="false" />
+	<Font id="2" name="微软雅黑" size="10" bold="false" italic="false" />
+	<Font id="3" name="微软雅黑" size="16" bold="false" italic="false" />
+	<Font id="4" name="微软雅黑" size="13" bold="false" italic="false" />
+	
+	<VerticalLayout name="pay_wnd" width="450" height="366" bkcolor="#FFFFFFFF">
+		<HorizontalLayout width="450" height="40" bkcolor="#FFFFFFFF">
+			<Label name="title" float="true" font="1" text="账户充值" pos="13,13,0,0" width="56" height="20" textcolor="#FF101010" align="left"/>
+			<Label name="expir_lab" visible="false" float="true" font="1" text="（您的会员时长不足3天，请及时续费）" pos="70,13,0,0" width="250" height="20" textcolor="FFDC143C"/>
+			<Button name="close_btn" float="true" pos="421,13,0,0" width="18" height="18" normalimage="file='TaskSkin\icon_close_18x18.png'" hotimage="file='TaskSkin\icon_close_18x18.png'" cursor="hand"/>
+		</HorizontalLayout>
+		<TabLayout name="pay_tab">
+		    <HorizontalLayout name="pay_goods_wnd" width="450" height="326" bkcolor="#FFFFFFFF"> 
+				<Label name="pay_service_lab" text="充值服务" textcolor="#FF666666" font="0" width="48" height="20" float="true" pos="16,26,0,0" />
+				
+				<Label name="origin_month" text="原价￥40.0" textcolor="#FF666666" align="center" textpadding="0,20,0,0" font="2" width="108" height="52" float="true" pos="82,10,0,0"/>
+				<Option name="month_price" group="pay" selected="true" text="包月￥36" textcolor="#FF101010" valign="top" align="center" textpadding="0,10,0,0" font="0" width="108" height="52" float="true" pos="82,10,0,0" selectedimage="file='TaskSkin\select_icon.png' source='0,0,10,10,' dest='88,21,98,31'" hotbkcolor="#1A0198F9" bordercolor="#FFE5E5E5" bordersize="1" cursor="hand"/>
+				<Label name="act_month" text="特惠" visible="false" textcolor="#FFFFFFFF" align="center" float="true" pos="164,0,0,0" width="30" height="15" bkimage="file='TaskSkin\icon_act.png'"/>
+				
+				<Label name="origin_season" text="原价￥120" textcolor="#FF666666" align="center" textpadding="0,20,0,0" font="2" width="108" height="52" float="true" pos="200,10,0,0" />
+				<Option name="season_price" group="pay" text="包季￥96" textcolor="#FF101010" valign="top" align="center" textpadding="0,10,0,0" font="0" width="108" height="52" float="true" pos="200,10,0,0" selectedimage="file='TaskSkin\select_icon.png' source='0,0,10,10,' dest='88,21,98,31'" hotbkcolor="#1A0198F9" bordercolor="#FFE5E5E5" bordersize="1" cursor="hand"/>
+				<Label name="act_season" text="特惠"  visible="false" textcolor="#FFFFFFFF" align="center" float="true" pos="282,0,0,0" width="30" height="15" bkimage="file='TaskSkin\icon_act.png'"/>
+				
+				<Label name="origin_year" text="原价￥480" textcolor="#FF666666" align="center" textpadding="0,20,0,0" font="2" width="108" height="52" float="true" pos="318,10,0,0" />
+				<Option name="year_price" group="pay" text="包年￥289" textcolor="#FF101010"  valign="top" align="center" textpadding="0,10,0,0" font="0" width="108" height="52" float="true" pos="318,10,0,0" selectedimage="file='TaskSkin\select_icon.png' source='0,0,10,10,' dest='88,21,98,31'" hotbkcolor="#1A0198F9" bordercolor="#FFE5E5E5" bordersize="1" cursor="hand"/>
+				<Label name="act_year" text="特惠"  visible="false" textcolor="#FFFFFFFF" align="center" float="true" pos="400,0,0,0" width="30" height="15" bkimage="file='TaskSkin\icon_act.png'"/>
+				
+				<Label name="des" text="活动描述" textcolor="#FF666666" font="0" width="48" height="20" float="true" pos="16,92,0,0" />
+				<Button name="des_detail" text="暂无活动" align="left" textcolor="#FF666666" font="0" width="340" height="36" float="true" pos="78,93,0,0"/>		
+				
+				<Label name="pay_way" text="支付方式" textcolor="#FF666666" font="0" width="48" height="20" float="true" pos="16,148,0,0" />
+				<Option name="wechat_pay_btn" group="pay_way_group" selected="true" text="微信支付" textcolor="#FF101010" textpadding="15,0,0,0" font="0" width="108" height="36" bkimage="file='TaskSkin\wechat_pay.png' source='0,0,16,16' dest='14,10,30,26'" float="true" pos="82,138,0,0" selectedimage="file='TaskSkin\select_icon.png' source='0,0,10,10,' dest='88,13,98,23'" hotbkcolor="#1A0198F9" bordercolor="#FF0198F9" selectedbkcolor="#1A0198F9" bordersize="1" cursor="hand"/>
+				<Option name="alipay_btn" group="pay_way_group" text="支付宝" textcolor="#FF101010" textpadding="15,0,0,0" font="0" width="108" height="36" bkimage="file='TaskSkin\alipay_normal.png' source='0,0,16,16' dest='19,10,35,26'" float="true" pos="200,138,0,0" selectedimage="file='TaskSkin\select_icon.png' source='0,0,10,10,' dest='88,13,98,23'" hotbkcolor="#1A0198F9" bordercolor="#FFE5E5E5"  selectedbkcolor="#1A0198F9" bordersize="1" cursor="hand"/>
+				
+				<Label name="pay_money_lable" text="充值金额" textcolor="#FF666666" font="0" width="48" height="20" float="true" pos="16,197,0,0" />
+				<Label name="pay_money" text="￥289.0" textcolor="#FFFF495F" font="0" width="50" height="20" float="true" pos="82,197,0,0" />
+				<Label name="plus_days" text="（实际获得1年+2个月）" textcolor="#FFFF495F" font="0" width="200" height="20" float="true" pos="122,197,0,0" />
+				<Button name="pay_btn" text="立即支付" textcolor="#FFFFFFFF" font="0" width="130" height="40" float="true" pos="82,252,0,0,0" hotimage="file='TaskSkin\pay_btn_hover.png'" normalimage="file='TaskSkin\pay_btn_normal.png'" pushedimage="file='TaskSkin\pay_btn_press.png'" cursor="hand"/>
+			</HorizontalLayout>
+		
+			<HorizontalLayout name="pay_content_wnd" width="450" height="326" bkcolor="#FFFFFFFF"> 
+				<Label name="qrcode"  width="160" height="160" float="true" pos="42,57,0,0"/>
+				<Label name="pay_way_label" width="160" height="30" text="使用微信扫码支付" font="1" textcolor="#FF09BB07" align="center" float="true" pos="42,227,0,0"/>
+				<Label name="oder_number_label" width="68" height="20" text="订单编号：" font="1" textcolor="#FF999999" align="center" float="true" pos="42,8,0,0"/>
+				<Label name="user_account_label" width="70" height="20" text="充值账户：" font="1" textcolor="#FF999999" align="center" float="true" pos="223,73,0,0"/>
+				<Label name="goods_type_label" width="70" height="20" text="充值套餐：" font="1" textcolor="#FF999999" align="center" float="true" pos="223,123,0,0"/>
+				<Label name="pay_money_label" width="70" height="20" text="支付金额：" font="1" textcolor="#FF999999" align="center" float="true" pos="223,173,0,0"/>
+				
+				<Label name="qr_oder_number" width="350" height="20" text="" align="left" font="4" textcolor="#FF666666" textpadding="0,0,0,0" float="true" pos="115,8,0,0" />
+				<Label name="qr_user_account" width="169" height="20" text="" font="1" textcolor="#FF666666" float="true" pos="298,73,0,0"/>
+				<Label name="qr_goods_type" width="169" height="20" text="" font="1" textcolor="#FF666666" float="true" pos="298,123,0,0"/>
+				<Label name="qr_pay_money" width="169" height="20" text="" font="1" textcolor="#FFFF495F" float="true" pos="298,173,0,0"/>
+			</HorizontalLayout>
+			<HorizontalLayout name="pay_compelete_wnd" width="450" height="326" bkcolor="#FFFFFFFF"> 
+			    <Label float="true" pos="183,10,0,0" width="84" height="84" bkimage="TaskSkin\icon_sucess.png" />
+				<Label name="pay_compelete_label" text="充值成功，点击确定关闭窗口" textcolor="#FF101010" align="center" width="250" height="30" font="3" float="true" pos="100，128，0，0"/>
+				<Label name="pay_compelete_warning" text="温馨提示:如果会员时长没有到账，请尝试重启客户端，或者联系客服" textcolor="#FF666666" align="center" width="400" height="30" font="0" float="true" pos="25，158，0，0"/>
+				<Button name="pay_compelete_btn" text="确定" textcolor="#FFFFFFFF" font="0" width="130" height="40" float="true" pos="160,223,0,0,0" hotimage="file='TaskSkin\pay_btn_hover.png'" normalimage="file='TaskSkin\pay_btn_normal.png'" pushedimage="file='TaskSkin\pay_btn_press.png'" cursor="hand"/>
+			</HorizontalLayout>
+		</TabLayout>
+	</VerticalLayout>
+</Window>

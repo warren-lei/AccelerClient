@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="20,20" caption="0,0,0,220" bktrans="true"  trayiconid="107" traytiptext="V速智能网游加速器" >
+<Font id="0" name="微软雅黑" size="14" default="true" />
+<Font id="1" name="微软雅黑" size="16" />
+<Font id="2" name="微软雅黑" size="22" />
+
+ <VerticalLayout name="vlayout_background">
+    <HorizontalLayout height="74"> <!-- 标题栏 -->
+        <HorizontalLayout name="hlayout_title" >
+
+        </HorizontalLayout>
+        
+    </HorizontalLayout>
+
+    <VerticalLayout> <!-- 主界面 -->
+
+    </VerticalLayout>
+
+</VerticalLayout>
+</Window>

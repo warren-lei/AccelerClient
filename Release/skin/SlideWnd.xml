@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="382,480" maxinfo="382,480" mininfo="40,40" roundcorner="0,0" showshadow="true" shadowcolor="#FF000000" shadowsize="3" shadowdarkness="130" shadowcorner="18,13,23,28">
+	<Font id="0" name="微软雅黑" size="12" bold="false" italic="false" default="true" />
+    <Font id="1" name="微软雅黑" size="14" bold="true" italic="false"/>
+	<Font id="2" name="微软雅黑" size="14" bold="false" italic="false"/>
+	<Font id="3" name="微软雅黑" size="16" bold="false" italic="false"/>
+	<Font id="4" name="微软雅黑" size="18" bold="false" italic="false"/>
+	<Font id="5" name="微软雅黑" size="12" bold="true" italic="false"/>
+	<Font id="6" name="微软雅黑" size="18" bold="true" italic="false"/>
+	<Font id="7" name="微软雅黑" size="22" bold="false" italic="false"/>
+	<Font id="8" name="微软雅黑" size="24" bold="false" italic="false"/> 
+	<Font id="9" name="微软雅黑" size="13" bold="false" italic="false"/>
+    <Font id="10" name="微软雅黑" size="16" bold="true" italic="false"/>
+	<Font id="11" name="微软雅黑" size="10" bold="false" italic="false"/>
+	
+    <!--Default name="Option" value="textcolor=&quot;#FF666666&quot; hottextcolor=&quot;#FF0198F9&quot; selectedtextcolor=&quot;#FF0198F9&quot; disabledtextcolor=&quot;#FF666666&quot; align=&quot;right&quot; selectedimage=&quot;file=&apos;TaskSkin\option_selected.png&apos; dest=&apos;0,0,18,18&apos;&quot; hotimage=&quot;file=&apos;TaskSkin\option_hover.png&apos; dest=&apos;0,0,18,18&apos;&quot; normalimage=&quot;file=&apos;TaskSkin\option_normal.png&apos; dest=&apos;0,0,18,18&apos;&quot; disabledimage=&quot;file=&apos;TaskSkin\option_normal.png&apos; dest=&apos;0,0,18,18&apos;&quot;"/-->
+	<Default name="VScrollBar" value="bknormalimage=&quot;file=&apos;TaskSkin\scrollbar_bg.png&apos; source=&apos;0,0,5,150&apos; dest=&apos;0,0,5,150&apos; corner=&apos;0,2,0,2&apos;&quot; bkhotimage=&quot;file=&apos;TaskSkin\scrollbar_bg.png&apos; source=&apos;0,0,5,150&apos; dest=&apos;0,0,5,150&apos; corner=&apos;0,2,0,2&apos;&quot; bkpushedimage=&quot;file=&apos;TaskSkin\scrollbar_bg.png&apos; source=&apos;0,0,5,150&apos; dest=&apos;0,0,5,150&apos; corner=&apos;0,2,0,2&apos;&quot; bkdisabledimage=&quot;file=&apos;TaskSkin\scrollbar_bg.png&apos; source=&apos;0,0,5,150&apos; dest=&apos;0,0,5,150&apos; corner=&apos;0,2,0,2&apos;&quot; showbutton1=&quot;false&quot; showbutton2=&quot;false&quot; thumbnormalimage=&quot;file=&apos;TaskSkin\scrollbar_rail.png&apos; source=&apos;0,0,6,50&apos; dest=&apos;0,0,6,50&apos; corner=&apos;0,2,0,2&apos; &quot; thumbhotimage=&quot;file=&apos;TaskSkin\scrollbar_rail_hover.png&apos; source=&apos;0,0,6,50&apos; dest=&apos;0,0,6,50&apos; corner=&apos;0,2,0,2&apos; &quot; thumbpushedimage=&quot;ffile=&apos;TaskSkin\scrollbar_rail_hover.png&apos; source=&apos;0,0,6,50&apos; dest=&apos;0,0,6,50&apos; corner=&apos;0,2,0,2&apos; &quot; thumbdisabledimage=&quot;file=&apos;TaskSkin\scrollbar_rail.png&apos; source=&apos;0,0,6,50&apos; dest=&apos;0,0,6,50&apos; corner=&apos;0,2,0,2&apos; &quot; railnormalimage=&quot;file=&apos;TaskSkin\scrollbar_rail.png&apos; source=&apos;0,0,6,50&apos;  dest=&apos;0,0,6,50&apos; corner=&apos;0,2,0,2&apos; &quot; railhotimage=&quot;file=&apos;TaskSkin\scrollbar_rail_hover.png&apos; dest=&apos;0,0,6,50&apos; source=&apos;0,0,6,50&apos; corner=&apos;0,2,0,2&apos;&quot; railpushedimage=&quot;file=&apos;TaskSkin\scrollbar_rail_hover.png&apos; dest=&apos;0,0,6,50&apos;  source=&apos;0,0,6,50&apos; corner=&apos;0,2,0,2&apos;&quot; raildisabledimage=&quot;file=&apos;TaskSkin\scrollbar_rail.png&apos; dest=&apos;0,0,6,50&apos; source=&apos;0,0,6,50&apos; corner=&apos;0,2,0,2&apos;&quot;" />	
+    <VerticalLayout name="slider_wnd" width="382" height="480" bkcolor="#FFFFFFFF">
+	    <Label name="set_focus" text="" font="1" float="true" pos="0,0,0,0" width="2" height="1" textcolor="#FF000000" disabledtextcolor="#FFA7A6AA" />
+		<TabLayout name="slider_wnd_switch">	
+	 
+			<HorizontalLayout name="tab_VIP" bkcolor="#FFFFFFFF">
+				<HorizontalLayout width="382" height="46" bkcolor1="#FF007BFF" bkcolor="#FF01ABFF" gradient="hor">		
+					<Label text="会员信息" font="2" float="true" pos="12,13,0,0" width="56" height="20" textcolor="#FFFFFFFF"/>
+					<Button name="member_close_btn" float="true" pos="350,12,0,0" width="18" height="18" normalimage="file=&apos;TaskSkin\close_btnnormal.png&apos;" hotimage="file=&apos;TaskSkin\close_btnhot.png&apos;" cursor="hand"/>
+				</HorizontalLayout>
+				<HorizontalLayout float="true" pos="0,41,0,0" width="382" height="342" bkcolor="#FFFFFFFF">
+					<Label float="true" pos="148,53,0,0" width="84" height="70" bkimage="file='TaskSkin\icon_vip.png'"/>					
+					<Label text="您好，尊敬的会员" float="true" font="2" pos="0,142,0,0" width="382" height="22" textcolor="#FF101010" align="center"/>					
+					<Label name="member_account" text="您的账号：" endellipsis="true" font="2" float="true" pos="0,170,0,0" width="382" height="20" textpadding="2,0,2,0" textcolor="#FF666666" align="center"/>  
+					<Label name="vip_date" text="会员有效期至：" endellipsis="true" font="2" float="true" pos="0,194,0,0" width="382" height="20" textpadding="2,0,2,0" textcolor="#FF666666" align="center"/>                      
+					<Button name="open_vip_btn" text="会员续费" font="3" float="true" pos="75,250,0,0" width="230" height="54" textcolor="#FFFFFFFF" normalimage="file='TaskSkin\but_230x54_normal.png'" hotimage="file='TaskSkin\but_230x54_hover.png'" pushedimage="file='TaskSkin\but_230x54_pressed.png'" cursor="hand"/>
+				</HorizontalLayout>
+				
+				<HorizontalLayout name="acc_expir_wnd" visible="false" pos="2,125,0,0" float="true" width="380" height="230" bkcolor="#FFFFFFFF" bordercolor="#FFCCCCCC" bordersize="1">
+					<Button name="acc_expir_close" visible="true" float="true" pos="350,10,0,0" width="18" height="18" tooltip="关闭" normalimage="file=&apos;TaskSkin\icon_close_18x18.png&apos;" cursor="hand"/>
+					<Label float="true" pos="148,16,0,0" width="84" height="84" bkimage="TaskSkin\icon_vip_expir.png" />
+					<Text text="您的会员" float="true" font="1" pos="0,100,0,0" textcolor="#FF101010" width="380" height="22" align="center" />
+					<Text text="已过期" float="true" font="1" pos="50,100,0,0" textcolor="#FFDC143C" width="380" height="22" align="center" />
+                    <Text text="请重新开通会员后进行登录" float="true" font="2" pos="0,125,0,0" textcolor="#FF666666" width="380" height="20" align="center" />
+					<Button name="acc_expir_btn" text="立即续费" textcolor="FFFFFFFF" float="true" pos="125,170,0,0" width="130" height="40" hotimage="file='TaskSkin\btn_130x40_hover.png'" normalimage="file='TaskSkin\btn_130x40_normal.png'" cursor="hand"/>
+				</HorizontalLayout>				
+				
+				<HorizontalLayout name="open_member_info" visible="false" pos="2,125,0,0" float="true" width="380" height="230" bkcolor="#FFFFFFFF" bordercolor="#FFCCCCCC" bordersize="1">
+					<Button name="o_mem_close" visible="true" float="true" pos="350,10,0,0" width="18" height="18" tooltip="关闭" normalimage="file=&apos;TaskSkin\icon_close_18x18.png&apos;" cursor="hand"/>
+					<Text float="true" pos="148,16,0,0" width="84" height="84" bkimage="TaskSkin\icon_warning.png"/>
+					<Text name="open_mem_remarks" text="" float="true" pos="20,108,0,0" width="340" height="200" showhtml="true" font="0" align="center"/>
+					<Button name="stop_speed_btn" text="确定" textcolor="#FFFFFFFF" float="true" pos="100,176,0,0" width="78" height="28" hotimage="file='TaskSkin\okbtn_78x28_hover.png'" normalimage="file='TaskSkin\okbtn_78x28_normal.png'" cursor="hand"/>
+					<Button name="cancel_acc_btn" text="取消" textcolor="#FF0198F9"  hottextcolor="#FFFFFFFF" float="true" pos="208,176,0,0"  width="78" height="28" hotimage="file='TaskSkin\okbtn_78x28_hover.png'" normalimage="file='TaskSkin\cancelbtn_78x28_normal.png'" cursor="hand" align="center"/>
+				</HorizontalLayout>
+
+				<HorizontalLayout float="true" pos="0,384,0,0" width="382" height="96">
+					<Button name="online_service" float="true" pos="40,0,0,0" width="92" height="56" text="联系客服" font="0" textcolor="#FF666666" hottextcolor="#FF0198F9" textpadding="0,30,0,0" normalimage="file='TaskSkin\icon_online_service.png' dest='31,0,61,30'" bkcolor="#FFFFFFFF" cursor="hand"/>
+					<Button name="member_info_center" float="true" pos="140,0,0,0" width="92" height="56" text="会员中心" font="0" textcolor="#FF666666" hottextcolor="#FF0198F9" textpadding="0,30,0,0" normalimage="file='TaskSkin\icon_vip_center.png' dest='31,0,61,30'"  bkcolor="#FFFFFFFF" cursor="hand"/>
+					<Button name="pc_notice" float="true" pos="240,0,0,0" width="92" height="56" text="官网公告" font="0" textcolor="#FF666666" hottextcolor="#FF0198F9" textpadding="0,30,0,0" normalimage="file='TaskSkin\icon_notice.png' dest='31,0,61,30'" bkcolor="#FFFFFFFF" cursor="hand"/>                  
+				</HorizontalLayout> 
+		    </HorizontalLayout>
+
+		    <HorizontalLayout name="tab_acc" bkcolor="#FFFFFFFF">	
+                <HorizontalLayout width="382" height="46" bkcolor1="#FF007BFF" bkcolor="#FF01ABFF" gradient="hor">		
+					<Label text="加速设置" font="2" float="true" pos="12,13,0,0" width="56" height="20" textcolor="#FFFFFFFF"/>
+					<Button name="acc_setting_close_btn" float="true" pos="350,12,0,0" width="18" height="18" normalimage="file=&apos;TaskSkin\close_btnnormal.png&apos;" hotimage="file=&apos;TaskSkin\close_btnhot.png&apos;" cursor="hand"/>
+				</HorizontalLayout>			    
+				<HorizontalLayout name="refresh_animation_wnd" float="true" pos="0,46,0,0" width="382" height="210" visible="true" >
+					<HorizontalLayout width="382" height="40" visible="true" bkcolor="#FFE1E6EA">
+						<Label text="节点名称" align="left" valign="vcenter" font="5" float="true" pos="16,0,0,0" width="60" height="40" textcolor="#FF101010"/>
+						<Label text="丢包率" align="center" font="5" float="true" pos="304,0,0,0" width="36" height="40" textcolor="#FF101010"/>						
+						<Button name="refresh_delay_btn" text="延迟" textcolor="#FF101010" font="5" textpadding="3,0,0,0" tooltip="点击刷新节点延迟" float="true" pos="190,0,0,0" width="50" height="40" normalimage="file='TaskSkin\icon_delay.png' dest='0,13,14,27'" cursor="hand"/>
+					</HorizontalLayout>
+					<Option name="alternative_node" text=" 直连节点" enabled="false" tooltip="正常节点无法进入指定区服，可以尝试备选节点" float="true" pos="16,46,0,0" textpadding="10,0,0,0" width="80" height="20" textcolor="#FF6E7482" selectedtextcolor="#FF6E7482" hottextcolor="#FF6E7482" selectedimage="file='TaskSkin\login_option_selected.png' dest='0,2,14,16'" normalimage="file='TaskSkin\rect_option_normal.png&apos; dest=&apos;0,2,14,16'" cursor="hand"/>
+					<HorizontalLayout name="node_lists_wnd" float="true" pos="0,75,0,0" width="360" height="125" visible="true" bkcolor="#FFFFFFFF">						
+						<List name="node_lists" height="125" bkcolor="#FFFFFFFF" textcolor="#FF666666" font="2" itemselectedimage="file='TaskSkin\option_selected.png' dest='16,5,34,23'" itemhotbkcolor="#FFFFFFFF" itemselectedbkcolor="#FFFFFFFF" itemshowhtml="true" itemalign="center" itembkcolor="#FFFFFFFF" itemaltbk="false" vscrollbar="true" hscrollbar="false">
+							<ListHeader height="1" menu="true">
+								<ListHeaderItem text="" font="0" height="0" width="200" sepwidth="1" align="left"/>
+								<ListHeaderItem text="" font="0" height="0" width="86" sepwidth="1" align="center"/>
+								<ListHeaderItem text="" font="0" height="0" width="74" sepwidth="1" align="center"/>
+							</ListHeader>
+						</List>
+						<Button name="get_nodes_failed" text="节点获取出现异常" font="0" float="true" pos="21,30,0,0" width="300" height="26" textcolor="#FF666666" enabled="false" align="center" textpadding="10,5,0,0" visible="true"/>
+						<Ring name="node_animation" bkimage="TaskSkin\node_refresh_animation.png" float="true" pos="149,30,0,0" width="64" height="64"/>					
+					</HorizontalLayout>						
+				</HorizontalLayout>  
+                <Label name="select_server_label" text="选择区服" textcolor="#FF101010" align="left" valign="vcenter" textpadding="16,0,0,0" font="5" float="true" pos="0,240,0,0" width="382" height="30" bkcolor="#FFE1E6EA"/>             								
+				<HorizontalLayout name="select_server_wnd" float="true" pos="22,284,0,0" width="382" height="30" visible="true" >
+					<Option name="auto_server" text=" 自动" selected="true" float="true" pos="0,0,0,0" textpadding="16,0,0,0" width="60" height="20" group="server" textcolor="#FF6E7482" selectedtextcolor="#FF6E7482" hottextcolor="#FF6E7482" selectedimage="file='TaskSkin\option_selected.png' dest='0,0,18,18'" hotimage="file='TaskSkin\option_hover.png' dest='0,0,18,18'" normalimage="file='TaskSkin\option_normal.png&apos; dest=&apos;0,0,18,18'" cursor="hand"/>
+					<Option name="sea_server" text=" 东南亚" float="true" pos="70,0,0,0" textpadding="16,0,0,0" width="60" height="20" group="server" textcolor="#FF666666" hottextcolor="#FF0198F9" selectedimage="file='TaskSkin\option_selected.png' dest='0,0,18,18'" hotimage="file='TaskSkin\option_hover.png' dest='0,0,18,18'" normalimage="file='TaskSkin\option_normal.png&apos; dest=&apos;0,0,18,18'" cursor="hand"/>
+					<Option name="ea_server" text=" 韩服" float="true" pos="140,0,0,0" textpadding="16,0,0,0" width="60" height="20"  group="server" textcolor="#FF666666" hottextcolor="#FF0198F9" selectedimage="file='TaskSkin\option_selected.png' dest='0,0,18,18'" hotimage="file='TaskSkin\option_hover.png' dest='0,0,18,18'" normalimage="file='TaskSkin\option_normal.png&apos; dest=&apos;0,0,18,18'" cursor="hand"/>
+					<Option name="na_server" text=" 美服" float="true" pos="210,0,0,0" textpadding="16,0,0,0" width="60" height="20"  group="server" textcolor="#FF666666" hottextcolor="#FF0198F9" selectedimage="file='TaskSkin\option_selected.png' dest='0,0,18,18'" hotimage="file='TaskSkin\option_hover.png' dest='0,0,18,18'" normalimage="file='TaskSkin\option_normal.png&apos; dest=&apos;0,0,18,18'" cursor="hand"/>
+					<Option name="eur_sever" text=" 欧服" float="true" pos="280,0,0,0" textpadding="16,0,0,0" width="60" height="20"  group="server" textcolor="#FF666666" hottextcolor="#FF0198F9" selectedimage="file='TaskSkin\option_selected.png' dest='0,0,18,18'" hotimage="file='TaskSkin\option_hover.png' dest='0,0,18,18'" normalimage="file='TaskSkin\option_normal.png&apos; dest=&apos;0,0,18,18'" cursor="hand"/>
+				</HorizontalLayout>
+				
+				<Label name="speed_mode_label" text="加速模式" textcolor="#FF101010" align="left" valign="vcenter" textpadding="16,0,0,0" font="5" float="true" pos="0,314,0,0" width="382" height="30" bkcolor="#FFE1E6EA"/>
+				<Button name="confirm_btn" text="确定" float="true" pos="125,425,0,0"  font="3" textcolor="#FFFFFFFF" width="130" height="40" normalimage="file=&apos;TaskSkin\btn_130x40_normal.png&apos;" hotimage="file=&apos;TaskSkin\btn_130x40_hover.png&apos;" cursor="hand"/>
+				<HorizontalLayout name="select_mode_wnd" float="true" pos="22,354,0,0" width="382" height="75" visible="true">
+					<Option name="mode0" text=" 自动模式" float="true" pos="0,0,0,0" textpadding="16,0,0,0" width="72" height="20" group="mode" textcolor="#FF6E7482" selectedtextcolor="#FF6E7482" hottextcolor="#FF6E7482" selectedimage="file='TaskSkin\option_selected.png' dest='0,0,18,18'" hotimage="file='TaskSkin\option_hover.png' dest='0,0,18,18'" normalimage="file='TaskSkin\option_normal.png&apos; dest=&apos;0,0,18,18'" cursor="hand"/>
+					<Option name="mode1" text=" 模式一" float="true" pos="0,30,0,0" textpadding="16,0,0,0" width="60" height="20" group="mode" textcolor="#FF666666" hottextcolor="#FF0198F9" selectedimage="file='TaskSkin\option_selected.png' dest='0,0,18,18'" hotimage="file='TaskSkin\option_hover.png' dest='0,0,18,18'" normalimage="file='TaskSkin\option_normal.png&apos; dest=&apos;0,0,18,18'" cursor="hand"/>
+					<Option name="mode2" text=" 模式二" float="true" pos="90,30,0,0" textpadding="16,0,0,0" width="60" height="20"  group="mode" textcolor="#FF666666" hottextcolor="#FF0198F9" selectedimage="file='TaskSkin\option_selected.png' dest='0,0,18,18'" hotimage="file='TaskSkin\option_hover.png' dest='0,0,18,18'" normalimage="file='TaskSkin\option_normal.png&apos; dest=&apos;0,0,18,18'" cursor="hand"/>
+					<Option name="mode3" text=" 模式三" float="true" pos="180,30,0,0" textpadding="16,0,0,0" width="60" height="20"  group="mode" textcolor="#FF666666" hottextcolor="#FF0198F9" selectedimage="file='TaskSkin\option_selected.png' dest='0,0,18,18'" hotimage="file='TaskSkin\option_hover.png' dest='0,0,18,18'" normalimage="file='TaskSkin\option_normal.png&apos; dest=&apos;0,0,18,18'" cursor="hand"/>
+					<Option name="mode4" text=" 模式四" float="true" pos="270,30,0,0" textpadding="16,0,0,0" width="60" height="20"  group="mode" textcolor="#FF666666" hottextcolor="#FF0198F9" selectedimage="file='TaskSkin\option_selected.png' dest='0,0,18,18'" hotimage="file='TaskSkin\option_hover.png' dest='0,0,18,18'" normalimage="file='TaskSkin\option_normal.png&apos; dest=&apos;0,0,18,18'" cursor="hand"/>
+				</HorizontalLayout>
+				
+				<HorizontalLayout name="acc_warning_wnd" visible="false" pos="2,125,0,0" float="true" width="380" height="230" bkcolor="#FFFFFFFF" bordercolor="#FFCCCCCC" bordersize="1">
+					<Button name="acc_warning_close" visible="true" float="true" pos="350,10,0,0" width="18" height="18" tooltip="关闭" normalimage="file=&apos;TaskSkin\icon_close_18x18.png&apos;" cursor="hand"/>
+					<Label float="true" pos="148,16,0,0" width="84" height="84" bkimage="TaskSkin\icon_warning.png"/>
+					<Text name="acc_warning_text" text="" float="true" pos="20,108,0,0" width="340" height="200" showhtml="true" font="0" align="center"/>
+					<Button name="acc_warning_ok" text="确定" textcolor="#FFFFFFFF" float="true" pos="100,176,0,0" width="78" height="28" hotimage="file='TaskSkin\okbtn_78x28_hover.png'" normalimage="file='TaskSkin\okbtn_78x28_normal.png'" cursor="hand"/>
+					<Button name="acc_warning_cancel" text="取消" textcolor="#FF0198F9"  hottextcolor="#FFFFFFFF" float="true" pos="208,176,0,0"  width="78" height="28" hotimage="file='TaskSkin\okbtn_78x28_hover.png'" normalimage="file='TaskSkin\cancelbtn_78x28_normal.png'" cursor="hand" align="center"/>
+				</HorizontalLayout>
+		   </HorizontalLayout>
+		    <HorizontalLayout name="tab_tool" bkcolor="#FFFFFFFF">
+                <HorizontalLayout width="382" height="46" bkcolor1="#FF007BFF" bkcolor="#FF01ABFF" gradient="hor">		
+					<Label text="工具箱" font="2" float="true" pos="12,13,0,0" width="56" height="20" textcolor="#FFFFFFFF"/>
+					<Button name="close_tool_btn" float="true" pos="350,12,0,0" width="18" height="18" normalimage="file=&apos;TaskSkin\close_btnnormal.png&apos;" hotimage="file=&apos;TaskSkin\close_btnhot.png&apos;" cursor="hand"/>
+				</HorizontalLayout>
+				<HorizontalLayout float="true" pos="0,60,0,0" width="382" height="400">					
+                    <VerticalLayout width="190" height="120" float="true" pos="1,1,0,0">
+                        <Label name="reset_net_logo" width="40" height="40" float="true" pos="75,1,0,0" bkimage="file='TaskSkin\icon_reset_net.png'"/>
+                        <Label name="reset_net_text" width="136" height="20" font="0" text="网络修复(需重启电脑)" textcolor="#FF666666" float="true" pos="28,50,0,0"/>
+                        <Button name="reset_network_btn" width="78" height="28" text="立即修复" align="center" tooltip="加速失败时，可以尝试进行网络修复，重启电脑后生效" font="0" textcolor="#FF0198F9" hottextcolor="#FFFFFFFF" float="true" pos="56,90,0,0" normalimage="file=&apos;TaskSkin\but_78x28_normal.png&apos;" hotimage="file=&apos;TaskSkin\okbtn_78x28_normal.png&apos;" pushedimage="file=&apos;TaskSkin\okbtn_78x28_pressed.png&apos;" cursor="hand"/>
+                    </VerticalLayout>
+                    <VerticalLayout width="190" height="120" float="true" pos="191,1,0,0">
+                        <Label name="system_service_logo" width="40" height="40" float="true" pos="75,1,0,0" bkimage="file='TaskSkin\icon_system_service.png'"/>
+                        <Label name="system_service_text" width="84" height="20" font="0" text="系统服务检测"  textcolor="#FF666666" float="true" pos="53,50,0,0"/>
+                        <Button name="system_service_btn" width="78" height="28" text="立即检测" align="center" tooltip="检测加速必须的系统服务是否开启" font="0" textcolor="#FF0198F9" hottextcolor="#FFFFFFFF" float="true" pos="56,90,0,0" normalimage="file=&apos;TaskSkin\but_78x28_normal.png&apos;" hotimage="file=&apos;TaskSkin\okbtn_78x28_normal.png&apos;" pushedimage="file=&apos;TaskSkin\okbtn_78x28_pressed.png&apos;" cursor="hand"/>
+                    </VerticalLayout>						
+					<VerticalLayout width="190" height="120" float="true" pos="1,150,0,0">
+                        <Label name="install_tap_logo" width="40" height="40" float="true" pos="75,1,0,0" bkimage="file='TaskSkin\icon_install_tap.png'"/>
+                        <Label name="install_tap_text" width="84" height="20" font="0" text="安装虚拟网卡" textcolor="#FF666666" float="true" pos="53,50,0,0"/>
+                        <Button name="install_tap_btn" width="78" height="28" text="立即安装" align="center" tooltip="加速模式四必须安装虚拟网卡" font="0" textcolor="#FF0198F9" hottextcolor="#FFFFFFFF" float="true" pos="56,90,0,0" normalimage="file=&apos;TaskSkin\but_78x28_normal.png&apos;" hotimage="file=&apos;TaskSkin\okbtn_78x28_normal.png&apos;" pushedimage="file=&apos;TaskSkin\okbtn_78x28_pressed.png&apos;" cursor="hand"/>
+                    </VerticalLayout>
+                    <VerticalLayout width="190" height="120" float="true" pos="191,150,0,0">
+                        <Label name="uninstall_tap_logo" width="40" height="40" float="true" pos="75,1,0,0" bkimage="file='TaskSkin\icon_uninstall_tap.png'"/>
+                        <Label name="uninstall_tap_text" width="84" height="20" font="0" text="卸载虚拟网卡" textcolor="#FF666666" float="true" pos="53,50,0,0"/>
+                        <Button name="uninstall_tap_btn" width="78" height="28" text="立即卸载" align="center" tooltip="虚拟网卡安装失败时候，可以先卸载再重新进行安装" font="0" textcolor="#FF0198F9" hottextcolor="#FFFFFFFF" float="true" pos="56,90,0,0" normalimage="file=&apos;TaskSkin\but_78x28_normal.png&apos;" hotimage="file=&apos;TaskSkin\okbtn_78x28_normal.png&apos;" pushedimage="file=&apos;TaskSkin\okbtn_78x28_pressed.png&apos;" cursor="hand"/>
+                    </VerticalLayout>
+                    <HorizontalLayout name="reset_network_wnd" visible="false" pos="62,70,0,0" width="258" height="288" float="true" bkcolor="#FFFFFFFF" bordercolor="#FFCCCCCC" bordersize="1">
+					    <Label name="reset_net_title" width="120" height="20" text="网络修复" font="5" textcolor="#FF101010" float="true" pos="16,9,0,0"/>
+                        <Button name="reset_net_close" visible="true" float="true" pos="227,10,0,0" width="18" height="18" tooltip="关闭" normalimage="file=&apos;TaskSkin\icon_close_18x18.png&apos;" cursor="hand"/>
+					    <Label name="reset_net_logo" width="84" height="84" float="true" pos="87,56,0,0" bkimage="file='TaskSkin\icon_sucess.png'"/>
+					    <Label name="reset_net_text" width="258" height="20" text="网络修复成功，重启计算机后生效。" font="0" textcolor="#FF666666" align="center" float="true" pos="1,160,0,0" />
+					    <Button name="reboot_pc" text="立即重启" float="true" pos="41,230,0,0" textcolor="#FFFFFFFF" width="78" height="28" hotimage="file='TaskSkin\okbtn_78x28_hover.png'" normalimage="file='TaskSkin\okbtn_78x28_normal.png'" pushedimage="file='TaskSkin\okbtn_78x28_pressed.png'" align="center" cursor="hand"/>
+					    <Button name="reset_net_cancel" text="取消" float="true" pos="139,230,0,0" width="78" height="28" textcolor="#FF0198F9" hottextcolor="#FFFFFFFF" normalimage="file=&apos;TaskSkin\but_78x28_normal.png&apos;" hotimage="file=&apos;TaskSkin\okbtn_78x28_normal.png&apos;" pushedimage="file=&apos;TaskSkin\okbtn_78x28_pressed.png&apos;" cursor="hand"/>					   
+					</HorizontalLayout>
+                    
+                    <HorizontalLayout name="install_tap_failed_wnd" visible="false" pos="62,70,0,0" width="258" height="288" float="true" bkcolor="#FFFFFFFF" bordercolor="#FFCCCCCC" bordersize="1">
+					    <Label name="install_tap_failed_title" width="120" height="20" text="安装虚拟网卡" font="5" textcolor="#FF101010" float="true" pos="16,9,0,0"/>
+                        <Button name="install_tap_failed_close" visible="true" float="true" pos="227,10,0,0" width="18" height="18" tooltip="关闭" normalimage="file=&apos;TaskSkin\icon_close_18x18.png&apos;" cursor="hand"/>
+					    <Label name="install_tap_failed_logo" width="84" height="84" float="true" pos="87,56,0,0" bkimage="file='TaskSkin\icon_warning.png'"/>
+					    <Label name="install_tap_failed_text" width="258" height="20" text="虚拟网卡安装失败，请重试" font="0" textcolor="#FF666666" align="center" float="true" pos="1,160,0,0" />
+					    <Button name="install_tap_failed_ok" text="重新安装" float="true" pos="41,230,0,0" textcolor="#FFFFFFFF" width="78" height="28" hotimage="file='TaskSkin\okbtn_78x28_hover.png'" normalimage="file='TaskSkin\okbtn_78x28_normal.png'" pushedimage="file='TaskSkin\okbtn_78x28_pressed.png'" align="center" cursor="hand"/>
+					    <Button name="install_tap_failed_cancel" text="取消" float="true" pos="139,230,0,0" width="78" height="28" textcolor="#FF0198F9" hottextcolor="#FFFFFFFF" normalimage="file=&apos;TaskSkin\but_78x28_normal.png&apos;" hotimage="file=&apos;TaskSkin\okbtn_78x28_normal.png&apos;" pushedimage="file=&apos;TaskSkin\okbtn_78x28_pressed.png&apos;" cursor="hand"/>					   
+					</HorizontalLayout>
+                    
+                    <HorizontalLayout name="toolbox_popup_wnd" visible="false" pos="62,70,0,0" width="258" height="288" float="true" bkcolor="#FFFFFFFF" bordercolor="#FFCCCCCC" bordersize="1">
+					    <Label name="toolbox_popup_title" width="120" height="20" text="网络修复" font="5" textcolor="#FF101010" float="true" pos="16,9,0,0"/>
+                        <Button name="toolbox_popup_close" visible="true" float="true" pos="227,10,0,0" width="18" height="18" tooltip="关闭" normalimage="file=&apos;TaskSkin\icon_close_18x18.png&apos;" cursor="hand"/>
+					    <Ring bkimage="TaskSkin\node_refresh_animation.png" float="true" pos="97,66,0,0" width="64" height="64"/>					
+					    <Label name="toolbox_popup_text" width="258" height="20" text="系统服务正在修复中…" font="0" textcolor="#FF666666" align="center" float="true" pos="1,160,0,0" />					    
+					</HorizontalLayout>
+					
+                    <HorizontalLayout name="tool_success_wnd" visible="false" pos="62,70,0,0" width="258" height="288" float="true" bkcolor="#FFFFFFFF" bordercolor="#FFCCCCCC" bordersize="1">
+					    <Label name="tool_success_title" width="120" height="20" text="系统服务检测" font="5" textcolor="#FF101010" float="true" pos="16,9,0,0"/>
+                        <Button name="tool_success_close" visible="true" float="true" pos="227,10,0,0" width="18" height="18" tooltip="关闭" normalimage="file=&apos;TaskSkin\icon_close_18x18.png&apos;" cursor="hand"/>
+					    <Label name="tool_success_logo" width="84" height="84" float="true" pos="87,56,0,0" bkimage="file='TaskSkin\icon_sucess.png'"/>
+					    <Label name="tool_success_text" width="258" height="20" text="系统服务全部正常开启" font="0" textcolor="#FF666666" align="center" float="true" pos="1,160,0,0" />
+					    <Button name="tool_success_ok_btn" text="确定" float="true" pos="90,230,0,0" width="78" height="28" textcolor="#FF0198F9" hottextcolor="#FFFFFFFF" normalimage="file=&apos;TaskSkin\but_78x28_normal.png&apos;" hotimage="file=&apos;TaskSkin\okbtn_78x28_normal.png&apos;" pushedimage="file=&apos;TaskSkin\okbtn_78x28_pressed.png&apos;" cursor="hand"/>					   
+					</HorizontalLayout>
+					
+	                <HorizontalLayout name="tool_failed_wnd" visible="false" pos="62,70,0,0" width="258" height="288" float="true" bkcolor="#FFFFFFFF" bordercolor="#FFCCCCCC" bordersize="1">
+					    <Label name="tool_failed_title" width="120" height="20" text="网络修复" font="5" textcolor="#FF101010" float="true" pos="16,9,0,0"/>
+                        <Button name="tool_failed_close" visible="true" float="true" pos="227,10,0,0" width="18" height="18" tooltip="关闭" normalimage="file=&apos;TaskSkin\icon_close_18x18.png&apos;" cursor="hand"/>
+					    <Label name="tool_failed_logo" width="84" height="84" float="true" pos="87,56,0,0" bkimage="file='TaskSkin\icon_warning.png'"/>
+					    <Label name="tool_failed_text" width="258" height="20" text="网络修复失败，请重试" font="0" textcolor="#FF666666" align="center" float="true" pos="1,160,0,0" />
+					    <Button name="tool_failed_ok_btn" text="确定" float="true" pos="90,230,0,0" textcolor="#FFFFFFFF" width="78" height="28" hotimage="file='TaskSkin\okbtn_78x28_hover.png'" normalimage="file='TaskSkin\okbtn_78x28_normal.png'" pushedimage="file='TaskSkin\okbtn_78x28_pressed.png'" align="center" cursor="hand"/>
+					</HorizontalLayout>	
+                    <HorizontalLayout name="service_state_w" visible="false" pos="2,55,0,0" width="380" height="280" float="true" bkcolor="#FFFFFFFF" bordercolor="#FFCCCCCC" bordersize="1" >
+						<Button name="service_state_close_1" float="true" pos="350,10,0,0" width="18" height="18" tooltip="关闭" normalimage="file=&apos;TaskSkin\icon_close_18x18.png&apos;" cursor="hand"/>
+                        <Button float="true" pos="30,40,0,0" width="84" height="84" normalimage="file='TaskSkin\icon_warning.png';" enabled="false" />						
+						<Text name="service_info" text="系统检测到以下服务未开启，为确保最优的联机加速体验，请手动开启服务" float="true" pos="120,40,0,0" font="0" width="300" height="300" textcolor="#FF666666" align="left" showhtml="true" />
+						<Button name="service_ok_btn" text="确定"  float="true" pos="120,220,0,0"  textcolor="#FFFFFFFF" width="78" height="28" hotimage="file='TaskSkin\okbtn_78x28_hover.png'" normalimage="file='TaskSkin\okbtn_78x28_normal.png'" pushedimage="file='TaskSkin\okbtn_78x28_pressed.png'" align="center" cursor="hand"/>
+					</HorizontalLayout>	
+				 </HorizontalLayout>
+			</HorizontalLayout>		 		   		
+						
+        </TabLayout>
+    </VerticalLayout>
+</Window>

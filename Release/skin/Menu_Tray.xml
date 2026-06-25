@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="108,104" mininfo="108,104" sizebox="4,4,4,4" caption="0,0,0,40"  showshadow="true" shadowsize="4" shadowcolor="#FF000000" shadowsharpness="170" shadowpositon="2,2" shadowdarkness="125">
+  <Font id="0" name="微软雅黑" size="12" bold="false" default="true" />
+  <Font id="1" name="微软雅黑" size="12" bold="true"/>
+  <Default name="Menu" font="0" value="itemtextpadding=&quot;26,0,0,0&quot; bkcolor=&quot;#FFFFFFFE&quot; itemselectedbkcolor=&quot;#FFe2e2e2&quot;" />
+  
+  <Menu >
+	<MenuElement name="open_main_wnd" font="0" height="32" width="100" text="打开主界面" iconsize="23,23" />
+    <MenuElement name="switch_account"  font="0" height="32" width="100"text="切换账号" />
+  	<MenuElement name="exit"   font="0" height="32" width="100" text="退出程序" />
+ </Menu>
+</Window>

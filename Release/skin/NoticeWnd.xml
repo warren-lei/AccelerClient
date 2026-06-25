@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window name="notice_wnd" size="300,200" sizebox="4,4,4,4" caption="0,0,0,40" mininfo="300,200" maxinfo="300,200" roundcorner="2,2" showshadow="true" shadowcolor="#FF000000" shadowsize="2" shadowdarkness="80" shadowcorner="8,8,8,8" >
+    <Font id="0" name="微软雅黑" size="12" bold="false" italic="false" default="true" />
+    <Font id="1" name="微软雅黑" size="14" bold="true" italic="false" />
+	<Font id="2" name="微软雅黑" size="16" bold="false" italic="false" />
+	<Font id="3" name="微软雅黑" size="18" bold="false" italic="false" />
+	<Default name="Option" value="textcolor=&quot;#FF999999&quot; textpadding=&quot;0,-1,0,0&quot; align=&quot;right&quot; selectedimage=&quot;file=&apos;TaskSkin\login_option_selected.png&apos; source=&apos;0,0,14,14&apos; dest=&apos;0,1,14,15&apos;&quot; normalimage=&quot;file=&apos;TaskSkin\login_option_normal.png&apos; source=&apos;0,0,14,14&apos; dest=&apos;0,1,14,15&apos;&quot;" />
+    <VerticalLayout  name="noticetype" width="300" height="200" bkcolor="#FFFFFFFF">
+        <HorizontalLayout width="300" height="30" bkcolor1="#FF007BFF" bkcolor="#FF01ABFF">
+            <Label text="通知公告" textcolor="#FFFFFFFF" float="true" pos="5,6,0,0" width="52" height="20" />
+            <Button name="close_btn" float="true" tooltip="关闭" pos="273,5,0,0" width="18" height="18" bkimage="file='TaskSkin\close_btnnormal.png'" hotimage="file='TaskSkin\close_btnhot.png'" cursor="hand"/>         
+	    </HorizontalLayout>
+	    <HorizontalLayout name="notice_normal" bkcolor="#FFFFFFFF">	
+	        <HorizontalLayout  bkcolor="#FFFFFFFF" float="true" pos="0,20,0,0" width="300" height="140">
+		        <Label name="title" text="1231" float="true" font="1" pos="0,0,0,0" width="300" height="18" textcolor="#FF666666" disabledtextcolor="#FFA7A6AA" align="center"/>	
+			    <Label name="content" text="通知公告通知公告通知公告通知公告通知公告通知公告通知公告通知公告通知公告通知公告通知公告通知公告通知公告通知公告" font="0" textcolor="#FF666666" pos="20, 24, 280, 150" vscrollbar="true" float="true" showhtml="true" align="left" />	
+			    <!--Button name="click_detail_btn" float="true" pos="20, 0, 280, 150" cursor="hand"/-->			 
+	        </HorizontalLayout>
+		    <!--HorizontalLayout  bkcolor="#FFFFFFFF" float="true" pos="0,140,0,0" width="300" height="30">
+			    <Label name="split_line_label" float="true" pos="0,0,0,0" width="300" height="1" bkcolor="#FFE1E6EA"/>
+			    <Option name="no_more_remind" text="不再提示" float="true" pos="5,7,0,0" width="69" height="16" textcolor="#FF6E7482" disabledtextcolor="#FFA7A6AA" align="right" valign="center" cursor="hand"/>
+		    </HorizontalLayout-->
+	    </HorizontalLayout>
+    </VerticalLayout>
+</Window>

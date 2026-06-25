@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>15.0</VCProjectVersion>
+    <ProjectGuid>{7D1C7692-E5F3-48DF-ADE4-C82CFA79FE96}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>AccelerClient</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.16299.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v120</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="PropertySheet.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="PropertySheet.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <IncludePath>E:\work\DuiLib_Ultimate-master;$(VC_IncludePath);$(WindowsSDK_IncludePath);$(SolutionDir)AccelerClient\QeeYouInclude</IncludePath>
+    <LibraryPath>$(VC_LibraryPath_x86);$(WindowsSDK_LibraryPath_x86);$(NETFXKitsDir)Lib\um\x86;C:\Program Files (x86)\Visual Leak Detector\lib\Win32</LibraryPath>
+    <TargetName>QeeYou</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <IncludePath>E:\gray\freeradius\sourcecode\Duilib;$(IncludePath)</IncludePath>
+    <LibraryPath>E:\gray\freeradius\sourcecode\Duilib\Lib;E:\work\CXL\AccelerClient\AccelerClient\QeeYouLib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <IncludePath>$(SolutionDir)Duilib;$(VC_IncludePath);$(WindowsSDK_IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)Duilib\lib;$(VC_LibraryPath_x86);$(WindowsSDK_LibraryPath_x86);$(NETFXKitsDir)Lib\um\x86;C:\Program Files (x86)\Visual Leak Detector\lib\Win32</LibraryPath>
+    <TargetName>vsu</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WINSOCK_DEPRECATED_NO_WARNINGS;_PROVER="$(PROVER)";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>.;..;$(SolutionDir)LogicLib;$(SolutionDir)ChromeBase\include;$(SolutionDir)HttpLib</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(SolutionDir)$(Configuration)\;QeeYouLib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>ChromeBase.lib;QeeYouNetwork_d.lib;CrashRpt1403d.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WINSOCK_DEPRECATED_NO_WARNINGS;_PROVER="$(PROVER)";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <AdditionalIncludeDirectories>.;..;$(SolutionDir)InterfaceLogic;$(SolutionDir)ygchrome\include</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+      <AdditionalLibraryDirectories>$(SolutionDir)$(Configuration)\;lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>vBaseLib.lib;CrashRpt1403.lib;VaieeNet.lib;QRGenerator.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <Profile>true</Profile>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <Profile>true</Profile>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="AbstractCommunication.h" />
+    <ClInclude Include="Base64UrlSafe.h" />
+    <ClInclude Include="CCircleProgressUI.h" />
+    <ClInclude Include="CLoginWind.h" />
+    <ClInclude Include="CMainWnd.h" />
+    <ClInclude Include="CNoticeWnd.h" />
+    <ClInclude Include="CPayWnd.h" />
+    <ClInclude Include="CrashReporter\CrashHandler.h" />
+    <ClInclude Include="CrashReporter\CrashRpt.h" />
+    <ClInclude Include="CrashReporter\CrashRptProbe.h" />
+    <ClInclude Include="CRingUI.h" />
+    <ClInclude Include="CSliderWnd.h" />
+    <ClInclude Include="Encrypt.h" />
+    <ClInclude Include="GlobalData.h" />
+    <ClInclude Include="md5\Md5.h" />
+    <ClInclude Include="ListEx.h" />
+    <ClInclude Include="MyMessageBox.h" />
+    <ClInclude Include="notification\notification_details.h" />
+    <ClInclude Include="notification\notification_observer.h" />
+    <ClInclude Include="notification\notification_registrar.h" />
+    <ClInclude Include="notification\notification_service.h" />
+    <ClInclude Include="notification\notification_service_impl.h" />
+    <ClInclude Include="notification\notification_source.h" />
+    <ClInclude Include="notification\notification_types.h" />
+    <ClInclude Include="ParentHWND.h" />
+    <ClInclude Include="Ping\PingIpAddress.h" />
+    <ClInclude Include="Ping\PingProxy.h" />
+    <ClInclude Include="ProcessStarter.h" />
+    <ClInclude Include="ProfileWapper.h" />
+    <ClInclude Include="QQWechatWnd.h" />
+    <ClInclude Include="QRGenerator.h" />
+    <ClInclude Include="RegisterOperation.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="sqlite\sqlite3.h" />
+    <ClInclude Include="sqlite\SqliteManager.h" />
+    <ClInclude Include="StarterLoop.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="SystemInfo.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="Threads\ThreadsImpl.h" />
+    <ClInclude Include="Threads\ThreadsManager.h" />
+    <ClInclude Include="TripleDes\TripleDes.h" />
+    <ClInclude Include="unzip.h" />
+    <ClInclude Include="UserMsg.h" />
+    <ClInclude Include="util.h" />
+    <ClInclude Include="VaieeNetLib.h" />
+    <ClInclude Include="win.h" />
+    <ClInclude Include="WindowDrawer.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Base64UrlSafe.cpp" />
+    <ClCompile Include="CCircleProgressUI.cpp" />
+    <ClCompile Include="CLoginWind.cpp" />
+    <ClCompile Include="CMainWnd.cpp" />
+    <ClCompile Include="CNoticeWnd.cpp" />
+    <ClCompile Include="CPayWnd.cpp" />
+    <ClCompile Include="CrashReporter\CrashHandler.cpp" />
+    <ClCompile Include="CRingUI.cpp" />
+    <ClCompile Include="CSliderWnd.cpp" />
+    <ClCompile Include="Encrypt.cpp" />
+    <ClCompile Include="GlobalData.cpp" />
+    <ClCompile Include="md5\Md5.cpp" />
+    <ClCompile Include="ListEx.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="MyMessageBox.cpp" />
+    <ClCompile Include="notification\notification_registrar.cc" />
+    <ClCompile Include="notification\notification_service_impl.cc" />
+    <ClCompile Include="ParentHWND.cpp" />
+    <ClCompile Include="Ping\PingIpAddress.cpp" />
+    <ClCompile Include="Ping\PingProxy.cpp" />
+    <ClCompile Include="ProcessStarter.cpp" />
+    <ClCompile Include="QQWechatWnd.cpp" />
+    <ClCompile Include="sqlite\SqliteManager.cpp" />
+    <ClCompile Include="StarterLoop.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="SystemInfo.cpp" />
+    <ClCompile Include="Threads\ThreadsImpl.cpp" />
+    <ClCompile Include="TripleDes\TripleDes.cpp" />
+    <ClCompile Include="unzip.cpp" />
+    <ClCompile Include="util.cpp" />
+    <ClCompile Include="WindowDrawer.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="AccelerClient.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\logo.ico" />
+    <Image Include="res\traylogo.ico" />
+    <Image Include="small.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="DuiLib.lib" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="PropertySheet.props">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="res\skin.zip" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\InterfaceLogic\InterfaceLogic.vcxproj">
+      <Project>{e6689cbf-2d22-4977-8eb3-79f368047c2f}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
