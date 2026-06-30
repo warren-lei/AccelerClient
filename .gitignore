@@ -1,0 +1,17 @@
+*.obj
+/AccelerClient/Release/*.log
+/ChromeBase/Release/*.log
+/HttpLib/Release/*.log
+/LogicLib/Release/*.log
+/Release/skin/TaskSkin/gamelogo/*.png
+*.tlog
+*.db
+*.db-shm
+*.db-wal
+*.exp
+*.iobj
+*.ipch
+*.ipdb
+*.pch
+*.pdb
+*.suo
